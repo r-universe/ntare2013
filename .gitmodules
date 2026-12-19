@@ -1,5 +1,13 @@
 [submodule ".registry"]
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
 	branch = HEAD
+[submodule "DescriptStat"]
+	path = DescriptStat
+	url = https://github.com/cran/DescriptStat
+[submodule "FinDataClean"]
+	path = FinDataClean
+	url = https://github.com/cran/FinDataClean
+[submodule "TidyTimeSeries"]
+	path = TidyTimeSeries
+	url = https://github.com/cran/TidyTimeSeries
